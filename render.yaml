@@ -1,0 +1,6 @@
+﻿services:
+  - type: web
+    name: roube-um-elefante
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
